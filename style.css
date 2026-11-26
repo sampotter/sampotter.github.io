@@ -157,20 +157,6 @@ a:hover { color: var(--accent-2); text-decoration: underline; }
   border: 1px solid var(--line);
 }
 
-/* hover swap: penguin fades in over the avatar */
-.mugshot .mug-hover {
-  position: absolute;
-  inset: 0;
-  height: 100%;
-  opacity: 0;
-  transition: opacity .25s ease;
-}
-.mugshot:hover .mug-hover { opacity: 1; }
-
-@media (prefers-reduced-motion: reduce) {
-  .mugshot .mug-hover { transition: none; }
-}
-
 .identity { margin-top: 1.25rem; }
 
 .name {
